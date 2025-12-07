@@ -18,8 +18,7 @@ A full-stack authentication system built with Node.js, Express, MongoDB, React, 
 ## 📸 Screenshots
 
 ### Desktop View
-<img width="871" height="844" alt="image" src="https://github.com/user-attachments/assets/0fcd5960-6e30-4e3d-b339-f55fbf62f2d2" />
-<img width="966" height="852" alt="image" src="https://github.com/user-attachments/assets/60aed671-be35-4258-8d15-c6e2fb0ad3e5" />
+<img width="1916" height="963" alt="{2F7C67A2-F089-428E-8A5B-8552CB02F839}" src="https://github.com/user-attachments/assets/fc03b422-ee42-47b9-acbd-e7f85f200271" />
 
 ## Login
 <img width="673" height="541" alt="image" src="https://github.com/user-attachments/assets/eda0cf82-bce4-4a17-85ac-94167e4d1542" />
